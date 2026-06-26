@@ -1,0 +1,58 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A beautiful, soft-focus shot of a flower arrangement.",
+      "imageUrl": "https://picsum.photos/seed/bloomlocal-hero/1920/1080",
+      "imageHint": "flower arrangement"
+    },
+    {
+      "id": "rose",
+      "description": "A single red rose.",
+      "imageUrl": "https://picsum.photos/seed/rose/400/400",
+      "imageHint": "red rose"
+    },
+    {
+      "id": "lily",
+      "description": "A white lily.",
+      "imageUrl": "https://picsum.photos/seed/lily/400/400",
+      "imageHint": "white lily"
+    },
+    {
+      "id": "tulip",
+      "description": "A pink tulip.",
+      "imageUrl": "https://picsum.photos/seed/tulip/400/400",
+      "imageHint": "pink tulip"
+    },
+    {
+      "id": "shop-1",
+      "description": "The exterior of a charming flower shop.",
+      "imageUrl": "https://picsum.photos/seed/shop1/600/400",
+      "imageHint": "flower shop"
+    },
+    {
+      "id": "shop-2",
+      "description": "The exterior of another flower shop.",
+      "imageUrl": "https://picsum.photos/seed/shop2/600/400",
+      "imageHint": "flower store"
+    },
+    {
+      "id": "premade-bouquet-1",
+      "description": "A pre-made bouquet with vibrant colors.",
+      "imageUrl": "https://picsum.photos/seed/bouquet1/600/400",
+      "imageHint": "colorful bouquet"
+    },
+    {
+      "id": "premade-bouquet-2",
+      "description": "A pre-made bouquet with pastel colors.",
+      "imageUrl": "https://picsum.photos/seed/bouquet2/600/400",
+      "imageHint": "pastel bouquet"
+    },
+    {
+      "id": "ai-assistant-banner",
+      "description": "An abstract artistic image representing AI and creativity.",
+      "imageUrl": "https://picsum.photos/seed/ai-banner/1200/400",
+      "imageHint": "abstract art"
+    }
+  ]
+}
